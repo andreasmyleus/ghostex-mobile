@@ -56,6 +56,7 @@
     "compression": "^1.8.2",
     "js-yaml": "^4.3.2",
     "nanoid": "^5.1.6",
+    "node-forge": "1.5.0",
     "shell-quote": "^1.11.0",
     "source-map-js": "^1.2.2"
   }
